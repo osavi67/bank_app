@@ -1,7 +1,7 @@
 from fastapi import FastAPI, HTTPException
 
-from bank.schemas import CreateWalletRequest
-from bank.wallets import (
+from Bank.schemas import CreateWalletRequest
+from Bank.wallets import (
     create_wallet,
     get_total_balance,
     get_wallet_balance,
